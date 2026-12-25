@@ -185,7 +185,7 @@ Manuel kurulum talimatları için `rules/` klasöründeki README'ye bakın.
 /plugin list ecc@ecc
 ```
 
-**Bu kadar!** Artık 72 agent, 334 skill ve 99 command'a erişiminiz var.
+**Bu kadar!** Artık 72 agent, 346 skill ve 99 command'a erişiminiz var.
 
 ---
 
